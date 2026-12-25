@@ -3,7 +3,7 @@
 
 content-index:
 
-  timestamp: '2026-12-24T03:47:10Z'
+  timestamp: '2026-12-25T03:30:54Z'
 
   entries:
 
@@ -15,26 +15,26 @@ content-index:
 
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|all&query=count&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: b90ca393132d20d50ac5b2183b76d725
-              timestamp: '2026-12-24T03:46:53Z'
+              md5-hash: 5017bcd55810e56b2377b3d89779077f
+              timestamp: '2026-12-25T03:30:38Z'
               size: 2482
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: 5aec90633387891ab368560c0958f834
-              timestamp: '2026-12-24T03:46:54Z'
+              md5-hash: 9c7b44747788479461898393c5b7db27
+              timestamp: '2026-12-25T03:30:39Z'
               size: 1247
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views|unq&query=uniques&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/views/latest-accum.json?raw=True&logo=github
-              md5-hash: e90db874c2cb75f80b09569b41abfb4e
-              timestamp: '2026-12-24T03:46:54Z'
+              md5-hash: 24d4fbca6223b6349a191ccf3fbfd017
+              timestamp: '2026-12-25T03:30:39Z'
               size: 2482
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/views/latest.json?raw=True
-              md5-hash: 29af6b233a4c6ed1bbdc1710e3924d62
-              timestamp: '2026-12-24T03:46:55Z'
+              md5-hash: 7999ce00967157172e1946c3ae104396
+              timestamp: '2026-12-25T03:30:40Z'
               size: 1247
 
         - dir: repo/andry81-3dparty/tacklebar--external_tools/badges/traffic/clones
@@ -44,25 +44,25 @@ content-index:
             - file: all.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|all&query=count&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
               md5-hash: d295b37191cc922352a9b54a4ed1add6
-              timestamp: '2026-12-24T03:46:56Z'
+              timestamp: '2026-12-25T03:30:41Z'
               size: 2492
 
             - file: all-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=count&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/clones/latest.json?raw=True
               md5-hash: 7999ce00967157172e1946c3ae104396
-              timestamp: '2026-12-24T03:46:57Z'
+              timestamp: '2026-12-25T03:30:42Z'
               size: 1247
 
             - file: unq.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=clones|unq&query=uniques&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/clones/latest-accum.json?raw=True&logo=github
               md5-hash: b7cd30d4cb38630348c3ca759d28ae72
-              timestamp: '2026-12-24T03:46:58Z'
+              timestamp: '2026-12-25T03:30:43Z'
               size: 2495
 
             - file: unq-14d.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=14d&query=uniques&url=https://github.com/andry81-stats/tacklebar--external_tools--gh-stats/raw/master/traffic/clones/latest.json?raw=True
               md5-hash: 7999ce00967157172e1946c3ae104396
-              timestamp: '2026-12-24T03:46:59Z'
+              timestamp: '2026-12-25T03:30:44Z'
               size: 1247
 
         - dir: repo/andry81-3dparty/tacklebar--external_tools/badges/metrics
@@ -72,31 +72,31 @@ content-index:
             - file: commits-since-latest.svg
               queried-url: https://img.shields.io/github/commits-since/andry81-3dparty/tacklebar--external_tools/latest?sort=semver&label=Github%20commits%20since%20latest
               md5-hash: fc7a3a97772df904429be7a8c7d28e53
-              timestamp: '2026-12-24T03:47:00Z'
+              timestamp: '2026-12-25T03:30:46Z'
               size: 1386
 
             - file: latest-release-name.svg
               queried-url: https://img.shields.io/github/v/release/andry81-3dparty/tacklebar--external_tools?include_prereleases&label=latest
               md5-hash: c069c222677cd077ed1f4c7511122299
-              timestamp: '2026-12-24T03:47:01Z'
+              timestamp: '2026-12-25T03:30:47Z'
               size: 1270
 
             - file: github-all-releases.svg
               queried-url: https://img.shields.io/github/downloads/andry81-3dparty/tacklebar--external_tools/total?label=Github%20dl|all&logo=github
               md5-hash: f6e8ccec19e70b36eabd92028b3e5d66
-              timestamp: '2026-12-24T03:47:02Z'
+              timestamp: '2026-12-25T03:30:47Z'
               size: 2508
 
             - file: sourceforge-all-releases.svg
               queried-url: https://img.shields.io/sourceforge/dt/tacklebar/tacklebar--external_tools?label=Sourceforge%20dl|all&logo=sourceforge
               md5-hash: a25ef5e7e97e0777d88639a4997b32a7
-              timestamp: '2026-12-24T03:47:03Z'
+              timestamp: '2026-12-25T03:30:48Z'
               size: 2995
 
             - file: totalcmd-tacklebar-downloads.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=totalcmd.net%20dl&query=downloads&url=https://github.com/andry81-stats/tacklebar--totalcmd-stats/raw/master/traffic/downloads/plugin/latest.json?raw=True
               md5-hash: 06cb5593d7dc33199b7baebe6bc86982
-              timestamp: '2026-12-24T03:47:04Z'
+              timestamp: '2026-12-25T03:30:49Z'
               size: 1323
 
         - dir: repo/andry81-3dparty/tacklebar--external_tools/badges/metrics
@@ -106,25 +106,25 @@ content-index:
             - file: totalcmd-board-replies.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=replies&query=replies&url=https://github.com/andry81-stats/tacklebar--totalcmd-stats/raw/master/traffic/board/totalcmd/latest.json?raw=True
               md5-hash: 0aeb507191c6631def412f4a0acd63b0
-              timestamp: '2026-12-24T03:47:05Z'
+              timestamp: '2026-12-25T03:30:50Z'
               size: 1259
 
             - file: totalcmd-board-views.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views&query=views&url=https://github.com/andry81-stats/tacklebar--totalcmd-stats/raw/master/traffic/board/totalcmd/latest.json?raw=True
               md5-hash: 20019f14179c0f11056364365ca1f1e9
-              timestamp: '2026-12-24T03:47:06Z'
+              timestamp: '2026-12-25T03:30:51Z'
               size: 1267
 
             - file: doublecmd-board-replies.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=replies&query=replies&url=https://github.com/andry81-stats/tacklebar--doublecmd-stats/raw/master/traffic/board/doublecmd/latest.json?raw=True
               md5-hash: 0aeb507191c6631def412f4a0acd63b0
-              timestamp: '2026-12-24T03:47:07Z'
+              timestamp: '2026-12-25T03:30:52Z'
               size: 1259
 
             - file: doublecmd-board-views.svg
               queried-url: https://img.shields.io/badge/dynamic/json?color=success&label=views&query=views&url=https://github.com/andry81-stats/tacklebar--doublecmd-stats/raw/master/traffic/board/doublecmd/latest.json?raw=True
               md5-hash: d398f2e867d5bc58c2f8e5b2bb32a888
-              timestamp: '2026-12-24T03:47:08Z'
+              timestamp: '2026-12-25T03:30:53Z'
               size: 1262
 
         - dir: repo/andry81-3dparty/tacklebar--external_tools/badges/metrics
@@ -134,12 +134,12 @@ content-index:
             - file: shields-repo-size.svg
               queried-url: https://img.shields.io/github/repo-size/andry81-3dparty/tacklebar--external_tools?logo=github
               md5-hash: 4197930615291d43a458e9b9487360af
-              timestamp: '2026-12-24T03:47:09Z'
+              timestamp: '2026-12-25T03:30:54Z'
               size: 2513
 
             - file: shields-code-size.svg
               queried-url: https://img.shields.io/github/languages/code-size/andry81-3dparty/tacklebar--external_tools?logo=github
               md5-hash: d26985091e9aad1b0408860873dfdf6a
-              timestamp: '2026-12-24T03:47:10Z'
+              timestamp: '2026-12-25T03:30:54Z'
               size: 2513
 
